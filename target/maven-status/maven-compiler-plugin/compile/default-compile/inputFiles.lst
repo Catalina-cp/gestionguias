@@ -1,0 +1,13 @@
+C:\Users\ccabe\OneDrive\Escritorio\gestionguias_v2\src\main\java\cl\duoc\gestionguias\consumer\GuiaConsumerService.java
+C:\Users\ccabe\OneDrive\Escritorio\gestionguias_v2\src\main\java\cl\duoc\gestionguias\config\S3Config.java
+C:\Users\ccabe\OneDrive\Escritorio\gestionguias_v2\src\main\java\cl\duoc\gestionguias\GestionguiasApplication.java
+C:\Users\ccabe\OneDrive\Escritorio\gestionguias_v2\src\main\java\cl\duoc\gestionguias\controller\GuiaController.java
+C:\Users\ccabe\OneDrive\Escritorio\gestionguias_v2\src\main\java\cl\duoc\gestionguias\entity\GuiaDespacho.java
+C:\Users\ccabe\OneDrive\Escritorio\gestionguias_v2\src\main\java\cl\duoc\gestionguias\service\GuiaService.java
+C:\Users\ccabe\OneDrive\Escritorio\gestionguias_v2\src\main\java\cl\duoc\gestionguias\dto\GuiaMensajeDTO.java
+C:\Users\ccabe\OneDrive\Escritorio\gestionguias_v2\src\main\java\cl\duoc\gestionguias\producer\GuiaProducer.java
+C:\Users\ccabe\OneDrive\Escritorio\gestionguias_v2\src\main\java\cl\duoc\gestionguias\repository\GuiaProcesadaRepository.java
+C:\Users\ccabe\OneDrive\Escritorio\gestionguias_v2\src\main\java\cl\duoc\gestionguias\config\RabbitMQConfig.java
+C:\Users\ccabe\OneDrive\Escritorio\gestionguias_v2\src\main\java\cl\duoc\gestionguias\repository\GuiaRepository.java
+C:\Users\ccabe\OneDrive\Escritorio\gestionguias_v2\src\main\java\cl\duoc\gestionguias\config\SecurityConfig.java
+C:\Users\ccabe\OneDrive\Escritorio\gestionguias_v2\src\main\java\cl\duoc\gestionguias\entity\GuiaProcesada.java
